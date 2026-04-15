@@ -1,1 +1,1 @@
-# joke-generator
+this is my first mini api project in python it cracks jokes thankyou bubye # joke-generator
